@@ -208,11 +208,18 @@ sobrevive.
 ## Qué hay hoy
 
 ```
-realestate   reels 41 (17/12/12)  ·  youtube 12 (4/4/4)  ·  carruseles 17 (9/4/4)
+realestate   reels 41 (17/12/12) + 6 de enero 2027  ·  youtube 12 (4/4/4)  ·  carruseles 17 (9/4/4)
              posts 25 (9/8/8)     ·  historias 109 (49/30/30)
 escapadita   reels 4 · youtube 4 · carruseles 8 · posts 8 · historias 25   (solo Mes 1)
 finanzas     reels 12 · carruseles 4 · posts 8 · historias 30              (solo Mes 1)
 ```
+
+Los reels de enero 2027 van en el **Mes 5** de Real Estate y viven en `RE_REELS_ENERO`:
+12 guiones de 6 tomas, cada toma un clip suelto de **10 segundos como máximo** (unas 20
+palabras) para producirlo en Google Flow. Seis son piezas del Mes 1 que se mudaron con su
+portada y su copy; las otras seis son nuevas (441–446). Los carga `aplicarReelsEnero()` una
+sola vez, con su propia marca (`S.reelsEnero`), **sin subir `CONTENT_STAMP`**: subirlo
+repasa todo lo demás y vuelve a sumar piezas que la clienta ya eliminó.
 
 Las historias del Mes 2 y 3 de Real Estate siguen una estructura pedida por la clienta:
 5 de "sobre mí" · 5 reseñas de Google · 5 de Facebook · 15 casas vendidas, con el texto
